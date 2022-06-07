@@ -10,4 +10,25 @@ https://user-images.githubusercontent.com/104558949/172286438-5781a7e0-a344-4d8b
 
 https://user-images.githubusercontent.com/104558949/172286716-a9f4fb70-5557-461d-8f54-475565fb2fd4.mov
 
+### Commission for Affiliate
+> Sidebar > Commission & Agent Plan > Commission (CMS) > CMS for affiliate
+
+https://user-images.githubusercontent.com/104558949/172287097-10aa32a2-3498-4a76-8189-30081b780b3e.mov
+
+## How to view ...
+
+### Agent
+> Sidebar > Agent Management > Dealer/Franchiser
+
+https://user-images.githubusercontent.com/104558949/172287564-1255d65a-4603-4b5c-a77b-73bd816b1179.mov
+
+### Statement for each agent roles
+> Sidebar > Statement > Dealer/Franchiser
+
+https://user-images.githubusercontent.com/104558949/172288204-a8eb8644-16e0-4761-9dff-ac49257ed6bb.mov
+
+
+
+
+
 
