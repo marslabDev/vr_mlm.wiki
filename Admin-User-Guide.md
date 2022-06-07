@@ -1,3 +1,20 @@
+## User Approved or Disabled
+Admin can disabled user or give approve permission to user.
+Following image mean user is under pending approving or be disabled.
+<img width="498" alt="Image for pending approved or be disabled" src="https://user-images.githubusercontent.com/104558949/172303594-f008d5d1-eabd-465b-9983-cec8b4725038.png">
+
+Admin can follow the following step to approved the user.
+> Sidebar > User Management > Users
+>
+> **OR**
+>
+> Sidebar > Agent Management > Dealer/Franchiser
+
+https://user-images.githubusercontent.com/104558949/172304037-133f0161-743a-438d-953e-bd846ae4c972.mov
+
+
+
+
 ## How to view, create, or edit ...
 ### Agent Plan
 > Sidebar > Commission & Agent Plan > Agent Plan
