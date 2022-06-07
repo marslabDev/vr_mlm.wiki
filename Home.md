@@ -5,6 +5,6 @@
 * [Trainer](/marslabDev/vr_mlm/wiki/Trainer)
 
 Un-completed Task
-- [] General
+- [ ] General
   - [ ] Language Translator
 - [ ] Hello World
