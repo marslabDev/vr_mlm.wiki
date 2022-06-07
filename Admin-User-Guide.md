@@ -15,6 +15,12 @@ https://user-images.githubusercontent.com/104558949/172286716-a9f4fb70-5557-461d
 
 https://user-images.githubusercontent.com/104558949/172287097-10aa32a2-3498-4a76-8189-30081b780b3e.mov
 
+### Settings
+> Sidebar > Settings > General
+
+https://user-images.githubusercontent.com/104558949/172288828-b68e29d5-358c-407e-8ae8-315ce04f3994.mov
+
+
 ## How to view ...
 
 ### Agent
